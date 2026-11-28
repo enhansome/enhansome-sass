@@ -52,8 +52,8 @@ The second, older syntax is known as the indented syntax (or just "Sass"). Inspi
 
 ## Frameworks
 
-* [Bootstrap 4](https://github.com/twbs/bootstrap) ⭐ 175,113 | 🐛 244 | 🌐 JavaScript | 📅 2026-11-26 - Bootstrap version 4, the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
-* [Bulma](https://github.com/jgthms/bulma) ⭐ 50,029 | 🐛 524 | 🌐 CSS | 📅 2026-11-24 - Modern CSS framework based on Flexbox.
+* [Bootstrap 4](https://github.com/twbs/bootstrap) ⭐ 175,111 | 🐛 244 | 🌐 JavaScript | 📅 2026-11-26 - Bootstrap version 4, the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
+* [Bulma](https://github.com/jgthms/bulma) ⭐ 50,027 | 🐛 524 | 🌐 CSS | 📅 2026-11-24 - Modern CSS framework based on Flexbox.
 * [Foundation for Sites](https://github.com/zurb/foundation-sites) ⭐ 29,824 | 🐛 81 | 🌐 JavaScript | 📅 2026-11-26 - The most advanced responsive front-end framework in the world. Quickly create prototypes and production code for sites that work on any kind of device.
 * [Bootstrap-sass](https://github.com/twbs/bootstrap-sass) ⭐ 12,489 | 🐛 31 | 🌐 SCSS | 📅 2026-01-03 - Official Sass port of Bootstrap 2 and 3.
 * [Cirrus](https://github.com/Spiderpig86/Cirrus) ⭐ 1,431 | 🐛 29 | 🌐 SCSS | 📅 2026-11-23 - A component and utility centric SCSS framework designed for rapid prototyping.
@@ -85,7 +85,7 @@ The second, older syntax is known as the indented syntax (or just "Sass"). Inspi
 ### Media Queries
 
 * [Breakpoint](https://github.com/at-import/breakpoint) ⭐ 2,077 | 🐛 29 | 🌐 CSS | 📅 2025-01-19 - Breakpoint makes writing media queries in Sass super simple.
-* [Sass MQ](https://github.com/sass-mq/sass-mq) ⭐ 1,983 | 🐛 3 | 🌐 SCSS | 📅 2026-10-17 - Sass mixin that helps you compose media queries in an elegant way.
+* [Sass MQ](https://github.com/sass-mq/sass-mq) ⭐ 1,982 | 🐛 3 | 🌐 SCSS | 📅 2026-10-17 - Sass mixin that helps you compose media queries in an elegant way.
 * [mq-scss](https://github.com/Dan503/mq-scss) ⭐ 126 | 🐛 0 | 🌐 CSS | 📅 2019-05-17 - An extreamly powerful but easy to use Sass media query mixin.
 * [include-media](https://eduardoboucas.github.io/include-media/) - Simple, elegant and maintainable media queries.
 * [Sass MediaQueries](http://rafalbromirski.github.io/sass-mediaqueries/) - Collection of useful media queries mixins for Sass (including iOS devices, TVs and more).
@@ -99,14 +99,14 @@ The second, older syntax is known as the indented syntax (or just "Sass"). Inspi
 ### Typography
 
 * [Typi](https://github.com/zellwk/typi) ⭐ 852 | 🐛 8 | 🌐 CSS | 📅 2022-12-09 - Sass mixin to make responsive typography easy.
-* [Sassy-Gridlover](https://github.com/hiulit/Sassy-Gridlover) ⭐ 221 | 🐛 2 | 🌐 HTML | 📅 2019-04-01 - Super easy to use Sass mixins to establish a typographic system with modular scale and vertical rhythm. Based on the Gridlover app.
+* [Sassy-Gridlover](https://github.com/hiulit/Sassy-Gridlover) ⭐ 220 | 🐛 2 | 🌐 HTML | 📅 2019-04-01 - Super easy to use Sass mixins to establish a typographic system with modular scale and vertical rhythm. Based on the Gridlover app.
 * [Sassline](https://sassline.com/) - Set text on the web to a baseline grid with Sass & rems using a responsive modular-scale.
 * [Shevy](http://kyleshevlin.github.io/shevy/) - Typography made easy. A vertical rhythm library.
 
 ### Animation
 
 * [Animate.scss](https://github.com/geoffgraham/animate.scss) ⭐ 652 | 🐛 9 | 🌐 SCSS | 📅 2025-03-21 -  Port of Dan Eden's [Animate.css](https://daneden.github.io/animate.css/) for SASS.
-* [Sass Burger](https://github.com/jorenvanhee/sass-burger) ⭐ 644 | 🐛 1 | 🌐 CSS | 📅 2021-09-29 - Sass mixin for creating animated hamburger icon.
+* [Sass Burger](https://github.com/jorenvanhee/sass-burger) ⭐ 643 | 🐛 1 | 🌐 CSS | 📅 2021-09-29 - Sass mixin for creating animated hamburger icon.
 * [Hover](http://ianlunn.github.io/Hover/) - Collection of CSS3 powered hover animated effects to be applied to links, buttons, logos, SVG, featured images and so on. Available in CSS, Sass, and LESS.
 * [Kf](https://kf-sass.com) - Sass mixin library for creating keyframe-based animations from maps.
 * [SpinThatShit](https://matejkustec.github.io/SpinThatShit/) - Set of SCSS mixins for single element loaders and spinners.
@@ -162,7 +162,7 @@ The second, older syntax is known as the indented syntax (or just "Sass"). Inspi
 * [OctoLinker](https://github.com/OctoLinker/browser-extension) ⭐ 5,397 | 🐛 62 | 🌐 HTML | 📅 2023-10-02 - Navigate through \*.scss and \*.sass files efficiently with the OctoLinker browser extension for GitHub.
 * [libsass](https://github.com/sass/libsass) ⚠️ Archived - C/C++ implementation of a Sass compiler.
 * [dart-sass](https://github.com/sass/dart-sass) ⭐ 4,239 | 🐛 81 | 🌐 Dart | 📅 2026-11-25 - Dart implementation of Sass.
-* [sass-loader](https://github.com/jtangelder/sass-loader) ⭐ 3,887 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-20 - Sass loader for webpack.
+* [sass-loader](https://github.com/jtangelder/sass-loader) ⭐ 3,888 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-20 - Sass loader for webpack.
 * [scss-lint](https://github.com/brigade/scss-lint) ⭐ 3,679 | 🐛 67 | 🌐 Ruby | 📅 2024-01-16 - Configurable tool for writing clean and consistent SCSS. [(deprecated)](https://github.com/brigade/scss-lint#notice-consider-other-tools-before-adopting-scss-lint) ⭐ 3,679 | 🐛 67 | 🌐 Ruby | 📅 2024-01-16
 * [sass-rails](https://github.com/rails/sass-rails) ⭐ 859 | 🐛 10 | 🌐 Ruby | 📅 2020-10-01 - Ruby on Rails stylesheet engine for Sass.
 * [libsass-python](https://github.com/dahlia/libsass-python) ⚠️ Archived - Binding of libsass for Python.
@@ -201,4 +201,4 @@ The second, older syntax is known as the indented syntax (or just "Sass"). Inspi
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

@@ -19,7 +19,7 @@
             "open_issues": 244,
             "owner": "twbs",
             "repo": "bootstrap",
-            "stars": 175113,
+            "stars": 175111,
             "topics": [
               "bootstrap",
               "css",
@@ -48,7 +48,7 @@
             "open_issues": 524,
             "owner": "jgthms",
             "repo": "bulma",
-            "stars": 50029,
+            "stars": 50027,
             "topics": [
               "css",
               "css-framework",
@@ -244,7 +244,7 @@
                 "open_issues": 3,
                 "owner": "sass-mq",
                 "repo": "sass-mq",
-                "stars": 1983,
+                "stars": 1982,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:31:18.621Z"
@@ -417,7 +417,7 @@
                 "open_issues": 2,
                 "owner": "hiulit",
                 "repo": "Sassy-Gridlover",
-                "stars": 221,
+                "stars": 220,
                 "topics": [
                   "gridlover",
                   "modular-scale",
@@ -473,7 +473,7 @@
                 "open_issues": 1,
                 "owner": "jorenvanhee",
                 "repo": "sass-burger",
-                "stars": 644,
+                "stars": 643,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:31:18.621Z"
@@ -713,7 +713,7 @@
                 "open_issues": 0,
                 "owner": "salesforce-ux",
                 "repo": "sass-deprecate",
-                "stars": 268,
+                "stars": 267,
                 "topics": [
                   "sass",
                   "sass-mixins",
@@ -952,7 +952,7 @@
             "open_issues": 7,
             "owner": "webpack",
             "repo": "sass-loader",
-            "stars": 3887,
+            "stars": 3888,
             "topics": [
               "dart-sass",
               "loader",
@@ -1127,7 +1127,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:37:56.124Z",
+    "last_updated": "2026-11-28T21:39:19.642Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.",

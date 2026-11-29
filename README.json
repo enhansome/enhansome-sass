@@ -15,11 +15,11 @@
             "id": 2126244,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T06:55:29Z",
-            "open_issues": 244,
+            "last_commit": "2026-11-29T01:12:27Z",
+            "open_issues": 229,
             "owner": "twbs",
             "repo": "bootstrap",
-            "stars": 175111,
+            "stars": 175120,
             "topics": [
               "bootstrap",
               "css",
@@ -45,10 +45,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2026-11-24T01:29:23Z",
-            "open_issues": 524,
+            "open_issues": 530,
             "owner": "jgthms",
             "repo": "bulma",
-            "stars": 50027,
+            "stars": 50026,
             "topics": [
               "css",
               "css-framework",
@@ -75,7 +75,7 @@
             "open_issues": 81,
             "owner": "foundation",
             "repo": "yeti",
-            "stars": 29824,
+            "stars": 29825,
             "topics": [
               "css",
               "foundation",
@@ -101,7 +101,7 @@
             "open_issues": 31,
             "owner": "twbs",
             "repo": "bootstrap-sass",
-            "stars": 12489,
+            "stars": 12490,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:18.621Z"
@@ -310,7 +310,7 @@
                 "open_issues": 25,
                 "owner": "yeun",
                 "repo": "open-color",
-                "stars": 5584,
+                "stars": 5585,
                 "topics": [
                   "adobe-library",
                   "color",
@@ -981,7 +981,7 @@
             "open_issues": 67,
             "owner": "sds",
             "repo": "scss-lint",
-            "stars": 3679,
+            "stars": 3678,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:18.621Z"
@@ -1127,7 +1127,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:39:19.642Z",
+    "last_updated": "2026-11-29T21:39:28.285Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.",

@@ -15,11 +15,11 @@
             "id": 2126244,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:12:27Z",
-            "open_issues": 229,
+            "last_commit": "2026-11-30T04:20:26Z",
+            "open_issues": 246,
             "owner": "twbs",
             "repo": "bootstrap",
-            "stars": 175120,
+            "stars": 175123,
             "topics": [
               "bootstrap",
               "css",
@@ -71,11 +71,11 @@
             "id": 2573058,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T05:43:43Z",
+            "last_commit": "2026-12-01T01:40:13Z",
             "open_issues": 81,
             "owner": "foundation",
             "repo": "yeti",
-            "stars": 29825,
+            "stars": 29829,
             "topics": [
               "css",
               "foundation",
@@ -122,7 +122,7 @@
             "open_issues": 29,
             "owner": "Spiderpig86",
             "repo": "Cirrus",
-            "stars": 1431,
+            "stars": 1430,
             "topics": [
               "card",
               "cirrus",
@@ -240,8 +240,8 @@
                 "id": 11683141,
                 "language": "SCSS",
                 "license": "MIT",
-                "last_commit": "2026-10-17T03:04:45Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T03:04:04Z",
+                "open_issues": 4,
                 "owner": "sass-mq",
                 "repo": "sass-mq",
                 "stars": 1982,
@@ -310,7 +310,7 @@
                 "open_issues": 25,
                 "owner": "yeun",
                 "repo": "open-color",
-                "stars": 5585,
+                "stars": 5584,
                 "topics": [
                   "adobe-library",
                   "color",
@@ -782,7 +782,7 @@
             "open_issues": 23,
             "owner": "airbnb",
             "repo": "css",
-            "stars": 6960,
+            "stars": 6959,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:18.621Z"
@@ -922,8 +922,8 @@
             "id": 72474275,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-25T19:33:29Z",
-            "open_issues": 81,
+            "last_commit": "2026-11-30T20:21:53Z",
+            "open_issues": 80,
             "owner": "sass",
             "repo": "dart-sass",
             "stars": 4239,
@@ -981,7 +981,7 @@
             "open_issues": 67,
             "owner": "sds",
             "repo": "scss-lint",
-            "stars": 3678,
+            "stars": 3679,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:18.621Z"
@@ -1127,7 +1127,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:39:28.285Z",
+    "last_updated": "2026-12-01T04:35:50.727Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.",
@@ -1139,7 +1139,7 @@
       "open_issues": 9,
       "owner": "Famolus",
       "repo": "awesome-sass",
-      "stars": 1902,
+      "stars": 1901,
       "topics": [
         "css",
         "sass",
